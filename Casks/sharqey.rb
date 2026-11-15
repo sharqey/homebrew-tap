@@ -1,6 +1,6 @@
 cask "sharqey" do
-  version "0.5.0"
-  sha256 "d3b7fca83966eacc39b9becf663f94b4078b3e7c1f5b9f19757cee9a28317704"
+  version "0.5.1"
+  sha256 "177cb8adf52e195c6a64b22e647c7eaf769fef868c6950527d0227196dac99e9"
 
   url "https://github.com/sharqey/desktop/releases/download/v#{version}/Sharqey-macOS.dmg"
   name "Sharqey"
